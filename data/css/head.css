@@ -133,17 +133,19 @@ fill: var(--green);
 
 @keyframes navItemTransition {
   from {
-    margin-left: 100%;
+    opacity: 0;
+    transform: translateY(-20px);
   }
 
   to {
-    margin-left: 0%;
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
 .nav-item-animation {
   animation-name: navItemTransition;
-  animation-duration: 3s;
+  animation-duration: 0.6s;
   animation-iteration-count: 1;
 }
 
@@ -287,7 +289,7 @@ fill: var(--green);
     height: 100vh;
     outline: 0px;
     z-index: 9;
-    transform: translateX(100vw);
+    opacity: 0;
     visibility: hidden;
     transition: var(--transition);
   }
@@ -305,7 +307,7 @@ fill: var(--green);
     height: 100vh;
     outline: 0px;
     z-index: 9;
-    transform: translateX(0vw);
+    opacity: 1;
     visibility: visible;
     transition: var(--transition);
 }

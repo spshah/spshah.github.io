@@ -155,7 +155,7 @@
   flex-direction: row;
   flex-flow: nowrap;
   height: 70%;
-  text-align: justify;
+  text-align: left;
   align-items: center;
   align-content: flex-start;
   margin-top: 5%;
@@ -246,34 +246,12 @@
 
 #about .inner {
   display: block;
-  text-align: justify;
-}
-
-@media (min-width: 768px) {
-  ul.skills-list {
-    display: none !important;
-  }
-}
-
-@media (max-width: 767px) {
-  ul.skills-list1 {
-    display: none !important;
-  }
+  text-align: left;
 }
 
 #about .intro ul.skills-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(20vw, 60vw));
-  gap: 0px 10px;
-  padding: 0px;
-  margin: 20px 0px 0px;
-  overflow: hidden;
-  list-style: none;
-  font-size: var(--fz-xl);
-}
-
-ul.skills-list1 {
-  display: block;
   gap: 0px 10px;
   padding: 0px;
   margin: 20px 0px 0px;
@@ -322,8 +300,7 @@ ul.skills-list1 {
   position: relative;
   margin-bottom: 10px;
   padding-left: 20px;
-  font-family: var(--font-mono);
-  font-size: var(--fz-xs);
+  font-size: var(--fz-md);
 }
 
 .about_intro ul.skills-list li::before {
@@ -349,7 +326,7 @@ ul.skills-list1 {
   position: relative;
   width: 100%;
   border-radius: 50%;
-  background-color: var(--green);
+  background-color: var(--lightest-navy);
 }
 
 .about_me_img .wrapper .img {
@@ -369,7 +346,7 @@ ul.skills-list1 {
     display: grid;
     grid-template-columns: 3fr 2fr;
     gap: 50px;
-    text-align: justify;
+    text-align: left;
   }
 
   #about .intro ul.skills-list {
@@ -416,8 +393,7 @@ ul.skills-list1 {
     position: relative;
     margin-bottom: 10px;
     padding-left: 20px;
-    font-family: var(--font-mono);
-    font-size: var(--fz-xl);
+    font-size: var(--fz-lg);
   }
 
   .about_intro ul.skills-list li::before {
@@ -443,7 +419,7 @@ ul.skills-list1 {
     position: relative;
     width: 100%;
     border-radius: 50%;
-    background-color: var(--green);
+    background-color: var(--lightest-navy);
   }
 
   .about_me_img .wrapper .img {
@@ -455,5 +431,22 @@ ul.skills-list1 {
 
   .about_me_img .wrapper:hover {
     display: hidden;
+  }
+}
+
+.about_intro ul.skills-list b {
+  color: var(--lightest-slate);
+}
+
+.about_me_img .wrapper .img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .about_me_img {
+    align-self: start;
   }
 }

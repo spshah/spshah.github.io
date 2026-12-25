@@ -24,11 +24,9 @@ margin-bottom:2rem;
   z-index: 10;
   height: 2px;
   width: 90%;
-  max-width: var(--tab-width) + 10px;
   border-radius: var(--border-radius);
   background: var(--green);
-  transform: translateX(calc(0 * var(--tab-width) + 20px));
-  transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0.1s;
+  transition: var(--transition);
 }
 
 @media screen and (min-width:768px) {
@@ -48,8 +46,6 @@ margin-bottom:2rem;
     height: var(--tab-height);
     border-radius: var(--border-radius);
     background: var(--green);
-    transform: translateY(calc(0 * var(--tab-height)));
-    transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0.1s;
   }
 
   .sel_btn , .desel_btn{
@@ -59,7 +55,7 @@ margin-bottom:2rem;
     position: relative;
     width: 100%;
     margin-left: 20px;
-    text-align:justify;
+    text-align:left;
   }
 }
 .sel_btn {
@@ -114,7 +110,6 @@ button {
 }
 .desel_btn:hover, .desel_btn:focus-visible {
   color: var(--green);
-  outline: 0px;
 }
 
 .job_type {
@@ -122,19 +117,12 @@ button {
 	flex-direction:row;
 	align-items: flex-start;
 	align-content: flex-start;
-  justify-content: space-between;
-  width:50vw;
-}
-
-@media scrren (min-width:786px) {
-  .job-type {
-    width:30px;
-  }
+  gap: 10px;
 }
 
 .job_type button {
 	height:40px;
-	width: 20%;
+	width: auto;
 	border-left:0px;
 }
 
@@ -143,7 +131,7 @@ button {
 .JobContainer {
   position: relative;
   width: 100%;
-  text-align:justify;
+  text-align:left;
 }
 
 .JobContainer h3 {
@@ -163,8 +151,35 @@ button {
 #Internship-1_ b {
 	color:var(--lightest-slate);
 }
-#Internship-1_ h5 {
+#Internship-1_ h4 {
 	color:var(--white);
 	margin-top:3rem;
-  font-size: var(--fz-xl);
+  font-size: var(--fz-lg);
+}
+
+.Jobpanel ul {
+  line-height: 1.5;
+}
+
+.Jobpanel li {
+  margin-bottom: 6px;
+}
+
+.Jobpanel .inline-link {
+  display: inline;
+  color: var(--green);
+}
+
+@media (max-width: 767px) {
+  .jobSidebar {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .jobSidebar .sel_btn, .jobSidebar .desel_btn {
+    width: auto;
+    flex-shrink: 0;
+  }
+  .Jobpanel ul {
+    padding-left: 20px;
+  }
 }

@@ -32,7 +32,7 @@
 }
 .intro span {
 	font-size:clamp(14px,5vw,16px);
-	color: green;
+	color: var(--green);
 	font-weight:400;
 	margin:0px 0px 30px 4px;
 	
@@ -100,7 +100,7 @@ audio {
 }
 
 #contact {
-	height:70vh;
+	min-height:70vh;
 }
 
 .flex-contact-container {
@@ -133,8 +133,8 @@ audio {
 
 .flex-contact-element-container p {
 	margin-top:10vh; 
-	width:70vw;
-  text-align: justify;
+	max-width:70ch;
+  text-align: left;
 }
 
 svg.feather {
@@ -216,9 +216,9 @@ svg.feather {
 }
 
 .Hcontact_icon_list li a svg {
-  width: 20vh;
+  width: min(20vh, 10vw);
   height: 5vw;
-  margin:0 5vw;
+  margin: 0 3vw;
 }
 
 
@@ -226,6 +226,8 @@ svg.feather {
 
 .Vicons_animation {
 	max-height : 0px;
+	overflow: hidden;
+	visibility: hidden;
 }
 
 
@@ -314,5 +316,3 @@ footer {
 	display : none;
 }
 }
-
-
