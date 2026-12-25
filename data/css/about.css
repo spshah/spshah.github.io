@@ -155,7 +155,7 @@
   flex-direction: row;
   flex-flow: nowrap;
   height: 70%;
-  text-align: left;
+  text-align: justify;
   align-items: center;
   align-content: flex-start;
   margin-top: 5%;
@@ -246,12 +246,34 @@
 
 #about .inner {
   display: block;
-  text-align: left;
+  text-align: justify;
+}
+
+@media (min-width: 768px) {
+  ul.skills-list {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  ul.skills-list1 {
+    display: none !important;
+  }
 }
 
 #about .intro ul.skills-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(20vw, 60vw));
+  gap: 0px 10px;
+  padding: 0px;
+  margin: 20px 0px 0px;
+  overflow: hidden;
+  list-style: none;
+  font-size: var(--fz-xl);
+}
+
+ul.skills-list1 {
+  display: block;
   gap: 0px 10px;
   padding: 0px;
   margin: 20px 0px 0px;
@@ -300,7 +322,8 @@
   position: relative;
   margin-bottom: 10px;
   padding-left: 20px;
-  font-size: var(--fz-md);
+  font-family: var(--font-mono);
+  font-size: var(--fz-xs);
 }
 
 .about_intro ul.skills-list li::before {
@@ -326,7 +349,7 @@
   position: relative;
   width: 100%;
   border-radius: 50%;
-  background-color: var(--lightest-navy);
+  background-color: var(--green);
 }
 
 .about_me_img .wrapper .img {
@@ -346,7 +369,7 @@
     display: grid;
     grid-template-columns: 3fr 2fr;
     gap: 50px;
-    text-align: left;
+    text-align: justify;
   }
 
   #about .intro ul.skills-list {
@@ -393,7 +416,8 @@
     position: relative;
     margin-bottom: 10px;
     padding-left: 20px;
-    font-size: var(--fz-lg);
+    font-family: var(--font-mono);
+    font-size: var(--fz-xl);
   }
 
   .about_intro ul.skills-list li::before {
@@ -419,7 +443,7 @@
     position: relative;
     width: 100%;
     border-radius: 50%;
-    background-color: var(--lightest-navy);
+    background-color: var(--green);
   }
 
   .about_me_img .wrapper .img {
@@ -434,19 +458,9 @@
   }
 }
 
-.about_intro ul.skills-list b {
-  color: var(--lightest-slate);
-}
-
 .about_me_img .wrapper .img img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: 50%;
-}
-
-@media screen and (min-width: 768px) {
-  .about_me_img {
-    align-self: start;
-  }
 }

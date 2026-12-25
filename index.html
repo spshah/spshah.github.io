@@ -121,6 +121,13 @@
 							<p>I'm currently a Senior Engineer at Interra Systems, working on the backend and checker engines of BATON, an automated, file-based audio-video quality control (QC) platform. It is multi-threaded C++ on Windows, with a roadmap toward a Linux port. Before this I worked on Linux-based EDA tools, where I focused on runtime, memory use and correctness on very large designs.</p>
 							<p>Here are the technologies I work with:</p>
 							<ul class="skills-list">
+								<li>C++ 11/14/17</li><li>Python 3</li><li>PowerShell &amp; CMake</li>
+								<li>Visual Studio &amp; WPA</li><li>GNU GDB &amp; Valgrind</li><li>Git, SVN &amp; Perforce</li>
+								<li>MXF, MP4 &amp; WAV/BWF</li><li>Dolby Vision &amp; SMPTE</li>
+								<li>ONNX Runtime &amp; Whisper</li><li>Silero VAD</li><li>llama.cpp &amp; MCP</li>
+								<li>Algorithm Optimization</li><li>Memory Optimization</li>
+							</ul>
+							<ul class="skills-list1">
 								<li><b>Languages &amp; tooling:</b> C++ (11/14/17), Python, PowerShell, CMake, Visual Studio, clang-cl/lld-link, SVN, Git</li>
 								<li><b>Debugging &amp; performance:</b> Windows Performance Analyzer (WPA), gflags, GDB, Valgrind, Purify, Coverity</li>
 								<li><b>Multimedia &amp; QC:</b> MXF, MP4, WAV/BWF and encrypted AS-DCP parsing, audio/video decoders, Dolby Vision shot reporting, SMPTE and drop-frame timecode, 5.1.4 immersive audio</li>
@@ -144,7 +151,7 @@
 					<h2 class="heading">Where I’ve Worked</h2>
 					<div class="tabs">
 						<div role="tablist" aria-label="Type of work" class="job_type">
-							<button role="tab" aria-selected="true" aria-controls="Experiences" id="Experiencebtn" type="button">Experience</button>
+							<button role="tab" aria-selected="true" aria-controls="Experiences" id="Experiencebtn" type="button">Experiences</button>
 							<button role="tab" aria-selected="false" aria-controls="Internships" tabindex="-1" id="Internshipbtn" type="button">Internships</button>
 						</div>
 	
@@ -155,7 +162,7 @@
 										<span>Interra Systems (Now)</span>
 									</button>
 									<button id="Experience-1" role="tab" type="button" tabindex="-1" aria-selected="false" aria-controls="Experience-1_">
-										<span>Synopsys India</span>
+										<span>Synopsys India Pvt Ltd.</span>
 									</button>
 									<button id="Experience-2" role="tab" type="button" tabindex="-1" aria-selected="false" aria-controls="Experience-2_">
 										<span>Interra Systems (2022-24)</span>
@@ -167,7 +174,7 @@
 										<h3><span>Senior Engineer</span><span class="company">&nbsp;@&nbsp;<a href="https://www.interrasystems.com/" class="inline-link" target="_blank" rel="noopener noreferrer">Interra Systems</a></span></h3>
 										<p class="range">April 2026 - Present</p>
 										<div>
-											<ul>
+											<ul style="line-height:1.5rem;">
 												<li>Develop the backend and checker engines of BATON, an automated, file-based audio-video quality control (QC) platform, in multi-threaded C++ on Windows, with a roadmap toward a Linux port.</li>
 												<li>Extended audio QC from 5.1 to 5.1.4 immersive audio (6 to 10 channels).</li>
 												<li>Added MXF conformance checks for index tables and KAG alignment.</li>
@@ -182,7 +189,7 @@
 										<h3 ><span>Senior Software Engineer (R&amp;D)</span><span class="company">&nbsp;@&nbsp;<a href="https://www.synopsys.com/" class="inline-link" target="_blank" rel="noopener noreferrer">Synopsys India Pvt. Ltd.</a></span></h3>
 										<p class="range">July 2024 - January 2026</p>
 										<div>
-											<ul>
+											<ul style="line-height:1.5rem;">
 <li>Redesigned the cross-probing (xref) injection engine, accelerating execution by up to 90% and achieving a 2-3x speedup on designs with more than 75% missing metadata.</li>
 <li>Implemented DFS-based traversal logic using internal graph-walk infrastructure, cutting redundant propagation and lowering runtime from 65 minutes to 5 minutes on 2.7M-instance netlists.</li>
 <li>Improved metadata accuracy and propagation reliability by 40% by re-engineering the injection algorithm to address synthesis-induced xref gaps.</li>
@@ -204,7 +211,7 @@
 										<h3 ><span>Engineer</span><span class="company">&nbsp;@&nbsp;<a href="https://www.interraeda.com/" class="inline-link" target="_blank" rel="noopener noreferrer">Interra Systems India Pvt. Ltd.</a></span></h3>
 										<p class="range">July 2022 - July 2024</p>
 										<div>
-											<ul>
+											<ul style="line-height:1.5rem;">
 													<li>Developed a GDSII layer editing utility, empowering users to directly modify multiple elements across files, boosting productivity by 20%.</li> 
 													<li>Implemented GDB tracing in MC2, reducing debug time by 5%.</li>
 													<li>Developed comprehensive and user-friendly error messages for invalid MDL syntax, reducing debugging time by up to 10%.</li> 
@@ -297,62 +304,6 @@
 				</section>		
 				<section id="projects">
 					<h2 class="heading">My Code Creations</h2>
-					<ul class="work-grid">
-						<li class="work-card">
-							<p class="work-kind">Professional</p>
-							<h3>Automated Regression &amp; Provenance Framework</h3>
-							<p>A repeatable local regression harness that compares each run with a golden run. It records which binaries and source revisions produced every result, and includes custom diagnostic hooks.</p>
-							<ul class="project-tech-list">
-								<li>Python</li>
-								<li>PowerShell</li>
-								<li>C++</li>
-								<li>SVN</li>
-							</ul>
-						</li>
-						<li class="work-card">
-							<p class="work-kind">Professional</p>
-							<h3>Audio-Video Conformance &amp; Decoder Engineering</h3>
-							<p>MXF index-table and KAG alignment checks, 5.1.4 immersive audio support, SMPTE and drop-frame timecode conversion, and Dolby Vision shot reporting.</p>
-							<ul class="project-tech-list">
-								<li>C++</li>
-								<li>MXF</li>
-								<li>SMPTE</li>
-								<li>Dolby Vision</li>
-							</ul>
-						</li>
-						<li class="work-card">
-							<p class="work-kind">Professional</p>
-							<h3>Speech &amp; VAD Calibration</h3>
-							<p>Migrated and debugged a Whisper-based dialect detection pipeline, and calibrated Silero VAD thresholds for speech presence, echo, impulsive noise and audio language metrics.</p>
-							<ul class="project-tech-list">
-								<li>ONNX Runtime</li>
-								<li>Whisper</li>
-								<li>Silero VAD</li>
-								<li>C++</li>
-							</ul>
-						</li>
-						<li class="work-card">
-							<p class="work-kind">Personal</p>
-							<h3>Manual Job Clipper</h3>
-							<p>A cross-browser Manifest V3 extension that clips job postings and saves them to a Notion database, using one wrapper over the <code>browser</code> and <code>chrome</code> APIs.</p>
-							<ul class="project-tech-list">
-								<li>JavaScript</li>
-								<li>Manifest V3</li>
-								<li>Notion API</li>
-							</ul>
-						</li>
-						<li class="work-card">
-							<p class="work-kind">Personal</p>
-							<h3>Knowledge &amp; Developer Tooling</h3>
-							<p>Exploring MCP-based workflows that connect issue trackers, email and Logseq knowledge graphs, alongside lightweight local LLMs.</p>
-							<ul class="project-tech-list">
-								<li>MCP</li>
-								<li>Logseq</li>
-								<li>llama.cpp</li>
-								<li>Ollama</li>
-							</ul>
-						</li>
-					</ul>
 					<ul class="projects">
 						<li class="project-list">
 							<div class="project-content">
@@ -375,15 +326,19 @@
 								</div>
 							</div>
 							<div class="project-image">
-							<img alt="" src="./data/images/XML-output2.png" loading="lazy">
-						</div>
+								<div class="frame">
+									<div class="img" style="max-width: 700px; display: block;">
+									<img alt="" src="./data/images/XML-output2.png" loading="lazy" style="max-width: 100%; display: block;">
+									</div>
+								</div>
+							</div>
 						</li>
 						<li class="project-list">
 							<div class="project-content">
 								<div>
 									<div class="project-title">
 										<div>
-											<h3>Bird Species Classification</h3>
+											<h3><a href="https://github.com/spshah/Projects/tree/master/portfolio/Bird_Species_Classification" target="_blank" rel="noopener noreferrer">Bird Species Classification</a></h3>
 										</div>
 										<div class="project-links">
 											<a href="https://github.com/spshah/Projects/tree/master/portfolio/Bird_Species_Classification" target="_blank" aria-label="Bird Species Classification on GitHub" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather">
@@ -405,31 +360,40 @@
 								</div>
 							</div>
 							<div class="project-image">
-							<img alt="" src="./data/images/bird-dataset.jpg" loading="lazy">
-						</div>
+								<div class="frame">
+									<div class="img" style="max-width: 700px; display: block;">
+									<img alt="" src="./data/images/bird-dataset.jpg" loading="lazy" style="max-width: 100%; display: block;">
+									<img alt="" src="./data/images/bird-dataset.jpg" loading="lazy" style="max-width: 100%; display: block;">
+									<img alt="" src="./data/images/bird-dataset.jpg" loading="lazy" style="max-width: 100%; display: block;">
+									</div>
+								</div>
+							</div>
 						</li>
 						<li class="project-list">
 							<div class="project-content">
 								<div>
 									<div class="project-title">
 										<div>
-											<h3>Voice-based Chatbot for Indian Language</h3>
+											<h3><a href="https://github.com/spshah/Projects/tree/master/portfolio/Chatbot" target="_blank" rel="noopener noreferrer">Voice-based Chatbot for Indian Language</a></h3>
 										</div>
 										<div class="project-links">
-											<a href="https://github.com/spshah/Projects/tree/master/portfolio/Chatbot" target="_blank" aria-label="Voice-based chatbot source on GitHub" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather">
+											<button type="button" class="video-button" data-video="video-dialog-1" aria-label="Play chatbot demo video 1"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather">
 													<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
 													<polyline points="15 3 21 3 21 9"></polyline>
 													<line x1="10" y1="14" x2="21" y2="3"></line>
-												</svg></a>
-									<button type="button" class="video-button" data-video="video-dialog-1" aria-label="Play chatbot demo video 1"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg></button>
+												</svg></button>
 									<dialog id="video-dialog-1" class="video-dialog" aria-label="Chatbot demo video 1">
 										<video src="./data/videos/chatbot-video1.mp4" controls preload="none"></video>
-										<form method="dialog"><button class="resume-button">Close</button></form>
+										<form method="dialog"><button>Close</button></form>
 									</dialog>
-											<button type="button" class="video-button" data-video="video-dialog-2" aria-label="Play chatbot demo video 2"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg></button>
+											<button type="button" class="video-button" data-video="video-dialog-2" aria-label="Play chatbot demo video 2"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather">
+													<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+													<polyline points="15 3 21 3 21 9"></polyline>
+													<line x1="10" y1="14" x2="21" y2="3"></line>
+												</svg></button>
 									<dialog id="video-dialog-2" class="video-dialog" aria-label="Chatbot demo video 2">
 										<video src="./data/videos/chatbot-video2.mp4" controls preload="none"></video>
-										<form method="dialog"><button class="resume-button">Close</button></form>
+										<form method="dialog"><button>Close</button></form>
 									</dialog>
 										</div>
 									</div>
@@ -451,8 +415,127 @@
 								</div>
 							</div>
 							<div class="project-image">
-							<img alt="" src="./data/images/chatbot1.png" loading="lazy">
-						</div>
+								<div class="frame">
+									<div class="img" style="max-width: 700px; display: block;">
+									<img alt="" src="./data/images/chatbot1.png" loading="lazy" style="max-width: 100%; display: block;">
+									<img alt="" src="./data/images/chatbot2.png" loading="lazy" style="max-width: 100%; display: block;">
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="project-list">
+							<div class="project-content">
+								<div>
+									<div class="project-title">
+										<div>
+											<h3>Automated Regression &amp; Provenance Framework</h3>
+										</div>
+									</div>
+									<div class="project-description">
+										<p>A repeatable local regression harness that compares each run with a golden run. It records which binaries and source revisions produced every result, and includes custom diagnostic hooks.</p>
+									</div>
+									<ul class="project-tech-list">
+									<li>Python</li>
+									<li>PowerShell</li>
+									<li>C++</li>
+									<li>SVN</li>
+									</ul>
+								</div>
+							</div>
+							<div class="project-image">
+								<div class="frame"></div>
+							</div>
+						</li>
+						<li class="project-list">
+							<div class="project-content">
+								<div>
+									<div class="project-title">
+										<div>
+											<h3>Audio-Video Conformance &amp; Decoder Engineering</h3>
+										</div>
+									</div>
+									<div class="project-description">
+										<p>MXF index-table and KAG alignment checks, 5.1.4 immersive audio support, SMPTE and drop-frame timecode conversion, and Dolby Vision shot reporting.</p>
+									</div>
+									<ul class="project-tech-list">
+									<li>C++</li>
+									<li>MXF</li>
+									<li>SMPTE</li>
+									<li>Dolby Vision</li>
+									</ul>
+								</div>
+							</div>
+							<div class="project-image">
+								<div class="frame"></div>
+							</div>
+						</li>
+						<li class="project-list">
+							<div class="project-content">
+								<div>
+									<div class="project-title">
+										<div>
+											<h3>Speech &amp; VAD Calibration</h3>
+										</div>
+									</div>
+									<div class="project-description">
+										<p>Migrated and debugged a Whisper-based dialect detection pipeline, and calibrated Silero VAD thresholds for speech presence, echo, impulsive noise and audio language metrics.</p>
+									</div>
+									<ul class="project-tech-list">
+									<li>ONNX Runtime</li>
+									<li>Whisper</li>
+									<li>Silero VAD</li>
+									<li>C++</li>
+									</ul>
+								</div>
+							</div>
+							<div class="project-image">
+								<div class="frame"></div>
+							</div>
+						</li>
+						<li class="project-list">
+							<div class="project-content">
+								<div>
+									<div class="project-title">
+										<div>
+											<h3>Manual Job Clipper</h3>
+										</div>
+									</div>
+									<div class="project-description">
+										<p>A cross-browser Manifest V3 extension that clips job postings and saves them to a Notion database, using one wrapper over the <code>browser</code> and <code>chrome</code> APIs.</p>
+									</div>
+									<ul class="project-tech-list">
+									<li>JavaScript</li>
+									<li>Manifest V3</li>
+									<li>Notion API</li>
+									</ul>
+								</div>
+							</div>
+							<div class="project-image">
+								<div class="frame"></div>
+							</div>
+						</li>
+						<li class="project-list">
+							<div class="project-content">
+								<div>
+									<div class="project-title">
+										<div>
+											<h3>Knowledge &amp; Developer Tooling</h3>
+										</div>
+									</div>
+									<div class="project-description">
+										<p>Exploring MCP-based workflows that connect issue trackers, email and Logseq knowledge graphs, alongside lightweight local LLMs.</p>
+									</div>
+									<ul class="project-tech-list">
+									<li>MCP</li>
+									<li>Logseq</li>
+									<li>llama.cpp</li>
+									<li>Ollama</li>
+									</ul>
+								</div>
+							</div>
+							<div class="project-image">
+								<div class="frame"></div>
+							</div>
 						</li>
 					</ul>
 				</section>

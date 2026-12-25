@@ -38,20 +38,12 @@
 }
 
 .intro .greeting {
+  line-height: 1.1;
   margin: 0px 0px 30px 4px;
   color: var(--green);
   font-family: var(--font-mono);
   font-size: clamp(var(--fz-sm),5vw,var(--fz-md));
   font-weight: 400;
-}
-
-.intro-name {
-  display: flex;
-  flex-flow: row nowrap;
-}
-
-.punch {
-  margin-top: 10vh;
 }
 
 .big-heading {
@@ -104,7 +96,6 @@ main {
   margin: 0px auto;
   width: 100%;
   max-width: 1600px;
-  box-sizing: border-box;
   min-height: 100vh;
   padding: 150px 50px;
 }
@@ -113,7 +104,7 @@ main.fillHeight {
   padding: 0px 50px;
 }
 
-@media screen and (min-width:768px) {
+@media screen and(min-width:768px) {
 main.fillHeight {
   padding: 0px 100px;
 }
@@ -138,12 +129,23 @@ main.fillHeight {
   }
 }
 
+.intro-name {
+  display: flex;
+}
+
+.punch {
+  margin-top: 10vh;
+}
+
+/* Keep the page inside the screen on phones and tablets */
+@media (max-width: 1079px) {
+  main {
+    box-sizing: border-box;
+  }
+}
+
 @media (max-width: 767px) {
   main.fillHeight {
-    padding: 0px 25px;
-  }
-  .intro-name {
-    flex-wrap: wrap;
-    margin-bottom: 15px;
+    padding-right: calc(20vw - 50px);
   }
 }

@@ -25,7 +25,7 @@ function SetupTabs(tablist) {
 		const tab = tabs.find(t => t.getAttribute('aria-selected') === 'true');
 		if (!indicator || !tab.offsetWidth) return;
 		const row = window.matchMedia('(max-width: 767px)').matches;
-		indicator.style.top = (row ? tab.offsetTop + tab.offsetHeight - 2 : tab.offsetTop) + 'px';
+		indicator.style.top = tab.offsetTop + 'px';
 		indicator.style.left = (row ? tab.offsetLeft : 0) + 'px';
 		indicator.style.width = row ? tab.offsetWidth + 'px' : '2px';
 		indicator.style.height = row ? '2px' : tab.offsetHeight + 'px';

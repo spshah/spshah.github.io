@@ -24,9 +24,10 @@ margin-bottom:2rem;
   z-index: 10;
   height: 2px;
   width: 90%;
+  max-width: var(--tab-width) + 10px;
   border-radius: var(--border-radius);
   background: var(--green);
-  transition: var(--transition);
+  transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0.1s;
 }
 
 @media screen and (min-width:768px) {
@@ -46,6 +47,7 @@ margin-bottom:2rem;
     height: var(--tab-height);
     border-radius: var(--border-radius);
     background: var(--green);
+    transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0.1s;
   }
 
   .sel_btn , .desel_btn{
@@ -55,7 +57,7 @@ margin-bottom:2rem;
     position: relative;
     width: 100%;
     margin-left: 20px;
-    text-align:left;
+    text-align:justify;
   }
 }
 .sel_btn {
@@ -117,12 +119,19 @@ button {
 	flex-direction:row;
 	align-items: flex-start;
 	align-content: flex-start;
-  gap: 10px;
+  justify-content: space-between;
+  width:50vw;
+}
+
+@media scrren (min-width:786px) {
+  .job-type {
+    width:30px;
+  }
 }
 
 .job_type button {
 	height:40px;
-	width: auto;
+	width: 20%;
 	border-left:0px;
 }
 
@@ -131,7 +140,7 @@ button {
 .JobContainer {
   position: relative;
   width: 100%;
-  text-align:left;
+  text-align:justify;
 }
 
 .JobContainer h3 {
@@ -154,23 +163,11 @@ button {
 #Internship-1_ h4 {
 	color:var(--white);
 	margin-top:3rem;
-  font-size: var(--fz-lg);
-}
-
-.Jobpanel ul {
-  line-height: 1.5;
-}
-
-.Jobpanel li {
-  margin-bottom: 6px;
-}
-
-.Jobpanel .inline-link {
-  display: inline;
-  color: var(--green);
+  font-size: var(--fz-xl);
 }
 
 @media (max-width: 767px) {
+  /* Three employers do not fit a phone, so let the row scroll */
   .jobSidebar {
     max-width: 100%;
     overflow-x: auto;
@@ -178,8 +175,5 @@ button {
   .jobSidebar .sel_btn, .jobSidebar .desel_btn {
     width: auto;
     flex-shrink: 0;
-  }
-  .Jobpanel ul {
-    padding-left: 20px;
   }
 }

@@ -113,6 +113,7 @@ span {
 
  */
 
+/* ---- Fixes that do not change the look ---- */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--nav-height);
@@ -139,12 +140,6 @@ html {
 
 .skip-link:focus {
   top: 10px;
-}
-
-@media (max-width: 767px) {
-  section {
-    max-width: 100%;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
