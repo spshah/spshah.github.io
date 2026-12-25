@@ -597,3 +597,64 @@
     color: var(--light-slate);
   }
 }
+
+/* Text on the left: put the image panel on the right, mirroring the other cards */
+@media (min-width: 768px) {
+  .project-list:nth-of-type(2n) .project-image {
+    grid-column: 6 / -1;
+  }
+
+  .project-list:nth-of-type(2n) .project-image .img,
+  .project-list:nth-of-type(2n) .project-image .img img {
+    margin-left: auto;
+  }
+}
+
+/* No teal fill around the images: fade their edges into the page instead */
+.project-list .project-image .frame {
+  background-color: transparent;
+}
+
+.project-list .project-image .frame::before {
+  display: none;
+}
+
+.project-list .project-image .img {
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent);
+}
+
+@media (min-width: 768px) {
+  .project-list .project-image .img img {
+    -webkit-mask-image: linear-gradient(to right, #000 75%, transparent);
+    mask-image: linear-gradient(to right, #000 75%, transparent);
+  }
+
+  .project-list:nth-of-type(2n) .project-image .img img {
+    -webkit-mask-image: linear-gradient(to left, #000 75%, transparent);
+    mask-image: linear-gradient(to left, #000 75%, transparent);
+  }
+}
+
+/* Image brightness: full on desktop, softer where text runs over the image */
+.project-list .project-image {
+  opacity: 1;
+}
+
+.project-list .project-image img {
+  opacity: 0.2;
+}
+
+.project-list .project-image img[src$=".webp"] {
+  opacity: 0.4;
+}
+
+@media (min-width: 1080px) {
+  .project-list .project-image img {
+    opacity: 0.7;
+  }
+
+  .project-list .project-image img[src$=".webp"] {
+    opacity: 1;
+  }
+}
